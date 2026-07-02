@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Solutions",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "TOMY Tech",
+    "subheadline": "Network • Security • IT Solutions — Professional installation, troubleshooting and cabling.",
+    "cta1": "Our Solutions",
+    "cta2": "Free Quote"
+  },
+  "about": {
+    "title": "Trusted Technology Expertise",
+    "text": "TOMY Tech is your trusted partner for network solutions, electronic security, and IT infrastructure. We combine technical expertise, responsiveness, and personalized service to deliver reliable solutions for businesses and individuals."
+  },
+  "services": {
+    "title": "Our Solutions",
+    "description": "Professional technical services tailored to your needs.",
+    "network": {
+      "name": "Network & Cabling",
+      "desc": "Installation, maintenance and troubleshooting of computer networks and structured cabling."
+    },
+    "security": {
+      "name": "Security & Surveillance",
+      "desc": "Cameras, access control, alarms and smart security systems."
+    },
+    "it": {
+      "name": "IT Solutions",
+      "desc": "IT infrastructure, technical support and digital transformation consulting."
+    },
+    "express": {
+      "name": "Express Troubleshooting",
+      "desc": "Fast on-site or remote intervention to resolve your technical issues."
+    },
+    "quote": {
+      "name": "Quote & Consulting",
+      "desc": "Personalized technical advice and free quote for all your projects."
+    },
+    "cta": "Request a Quote"
+  },
+  "why": {
+    "title": "Why Choose TOMY Tech?",
+    "reasons": [
+      { "title": "Technical Expertise", "desc": "A qualified and experienced team." },
+      { "title": "Fast Response", "desc": "Express troubleshooting within 24h." },
+      { "title": "Tailored Solutions", "desc": "Solutions adapted to your needs." },
+      { "title": "Free Quote", "desc": "Transparency with no obligation." }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Need a quote or an intervention? Tell us about your project.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send",
+      "success": "Thank you! We will contact you as soon as possible."
+    },
+    "whatsapp": "Contact us on WhatsApp",
+    "email": "tech@tomyglobalservices.com"
+  },
+  "footer": {
+    "tagline": "Trusted technology, excellent service.",
+    "backToMain": "TOMY Global Services main site",
+    "services": "Our Solutions",
+    "quickLinks": "Quick Links",
+    "copyright": "© {year} TOMY Tech. A division of TOMY Global Services."
+  }
+}

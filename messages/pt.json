@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Início",
+    "services": "Soluções",
+    "contact": "Contato"
+  },
+  "hero": {
+    "headline": "TOMY Tech",
+    "subheadline": "Rede • Segurança • Soluções IT — Instalação, solução de problemas e cabeamento profissionais.",
+    "cta1": "Nossas Soluções",
+    "cta2": "Orçamento Grátis"
+  },
+  "about": {
+    "title": "Expertise Tecnológica de Confiança",
+    "text": "A TOMY Tech é sua parceira de confiança para soluções de rede, segurança eletrônica e infraestrutura de TI. Combinamos expertise técnica, rapidez e atendimento personalizado para oferecer soluções confiáveis para empresas e particulares."
+  },
+  "services": {
+    "title": "Nossas Soluções",
+    "description": "Serviços técnicos profissionais adaptados às suas necessidades.",
+    "network": {
+      "name": "Rede & Cabeamento",
+      "desc": "Instalação, manutenção e solução de problemas de redes de computadores e cabeamento estruturado."
+    },
+    "security": {
+      "name": "Segurança & Vigilância",
+      "desc": "Câmeras, controle de acesso, alarmes e sistemas de segurança inteligentes."
+    },
+    "it": {
+      "name": "Soluções de TI",
+      "desc": "Infraestrutura de TI, suporte técnico e consultoria em transformação digital."
+    },
+    "express": {
+      "name": "Suporte Express",
+      "desc": "Intervenção rápida no local ou remota para resolver seus problemas técnicos."
+    },
+    "quote": {
+      "name": "Orçamento & Consultoria",
+      "desc": "Consultoria técnica personalizada e orçamento gratuito para todos os seus projetos."
+    },
+    "cta": "Solicitar Orçamento"
+  },
+  "why": {
+    "title": "Por Que Escolher a TOMY Tech?",
+    "reasons": [
+      { "title": "Expertise Técnica", "desc": "Uma equipe qualificada e experiente." },
+      { "title": "Resposta Rápida", "desc": "Suporte expresso em até 24h." },
+      { "title": "Soluções Sob Medida", "desc": "Soluções adaptadas às suas necessidades." },
+      { "title": "Orçamento Grátis", "desc": "Transparência sem compromisso." }
+    ]
+  },
+  "contact": {
+    "title": "Fale Conosco",
+    "subtitle": "Precisa de um orçamento ou intervenção? Conte-nos sobre seu projeto.",
+    "form": {
+      "name": "Nome",
+      "email": "Email",
+      "phone": "Telefone",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "send": "Enviar",
+      "success": "Obrigado! Entraremos em contato o mais breve possível."
+    },
+    "whatsapp": "Fale conosco pelo WhatsApp",
+    "email": "tech@tomyglobalservices.com"
+  },
+  "footer": {
+    "tagline": "Tecnologia confiável, serviço de excelência.",
+    "backToMain": "Site principal TOMY Global Services",
+    "services": "Nossas Soluções",
+    "quickLinks": "Links rápidos",
+    "copyright": "© {year} TOMY Tech. Uma divisão da TOMY Global Services."
+  }
+}

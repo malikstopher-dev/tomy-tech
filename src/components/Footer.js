@@ -27,18 +27,18 @@ export default function Footer() {
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-brand-gold">{t('services')}</h4>
             <ul className="space-y-2">
-              <li><span className="text-gray-300 text-sm">Réseau & Câblage</span></li>
-              <li><span className="text-gray-300 text-sm">Sécurité & Surveillance</span></li>
-              <li><span className="text-gray-300 text-sm">Solutions IT</span></li>
+              <li><span className="text-gray-300 text-sm">{locale === 'fr' ? 'Réseau & Câblage' : locale === 'pt' ? 'Rede & Cabeamento' : 'Network & Cabling'}</span></li>
+              <li><span className="text-gray-300 text-sm">{locale === 'fr' ? 'Sécurité & Surveillance' : locale === 'pt' ? 'Segurança & Vigilância' : 'Security & Surveillance'}</span></li>
+              <li><span className="text-gray-300 text-sm">{locale === 'fr' ? 'Solutions IT' : locale === 'pt' ? 'Soluções de TI' : 'IT Solutions'}</span></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-brand-gold">{t('quickLinks')}</h4>
             <ul className="space-y-2">
-              <li><Link href="/" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">Accueil</Link></li>
-              <li><Link href="/services" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">Solutions</Link></li>
-              <li><Link href="/contact" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">Contact</Link></li>
+              <li><Link href="/" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">{locale === 'fr' ? 'Accueil' : locale === 'pt' ? 'Início' : 'Home'}</Link></li>
+              <li><Link href="/services" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">{locale === 'fr' ? 'Services' : locale === 'pt' ? 'Serviços' : 'Services'}</Link></li>
+              <li><Link href="/contact" className="text-gray-300 hover:text-brand-gold transition-colors text-sm">{locale === 'fr' ? 'Contact' : locale === 'pt' ? 'Contato' : 'Contact'}</Link></li>
               <li>
                 <a href="https://tomy-global-services.vercel.app" target="_blank" rel="noopener noreferrer"
                    className="text-brand-gold hover:underline transition-colors text-sm">

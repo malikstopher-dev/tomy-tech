@@ -172,7 +172,7 @@ async function CtaSection({ locale }) {
             href="/contact"
             className="px-10 py-4 bg-brand-gold text-brand-navy font-bold rounded-lg hover:bg-yellow-400 transition-all duration-300 text-lg shadow-lg shadow-brand-gold/20"
           >
-            Devis Gratuit
+            {locale === 'fr' ? 'Devis Gratuit' : locale === 'pt' ? 'Orçamento Grátis' : 'Free Quote'}
           </a>
           <a
             href="https://wa.me/1234567890"
@@ -180,7 +180,7 @@ async function CtaSection({ locale }) {
             rel="noopener noreferrer"
             className="px-10 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white hover:text-brand-navy transition-all duration-300"
           >
-            WhatsApp
+            {locale === 'fr' ? 'WhatsApp' : locale === 'pt' ? 'WhatsApp' : 'WhatsApp'}
           </a>
         </div>
       </div>
